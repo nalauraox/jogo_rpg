@@ -1,0 +1,138 @@
+🏰 Castelo das Sombras Antigas — RPG de Terminal em Python
+ 
+“As Sombras não são eternas — basta uma faísca de coragem para dissipá-las.”
+ 
+📜 Sobre o Jogo
+ 
+Castelo das Sombras Antigas é um RPG de texto interativo em Python, com foco em narrativa, combate por turnos e progressão de personagem.
+ 
+Você encarna um herói — Guerreiro, Mago, Ladino ou Clérigo — e atravessa locais repletos de perigos, até enfrentar o Senhor das Sombras, que ameaça toda a região.
+ 
+O jogo roda inteiramente no terminal, sem dependências externas, e pode ser jogado manualmente ou com uma IA que toma decisões automaticamente.
+ 
+🎮 Funcionalidades Principais
+ 
+⚔️ Sistema de combate por turnos
+ 
+🧙‍♂️ Quatro classes jogáveis, com habilidades únicas
+ 
+💎 Progressão de nível, XP e ouro
+ 
+🧪 Inventário com poções de cura
+ 
+🧩 Cenários com narrativa e recompensas
+ 
+🧠 Modo IA automático (o jogo joga sozinho)
+ 
+🎭 Eventos de história e ambientação sombria
+ 
+🧝‍♂️ Classes Jogáveis
+Classe  Vida Máx    Ataque  Defesa  Habilidade Especial Cooldown    Descrição
+Guerreiro   150 20  15  Golpe Poderoso  3   Dano físico duplo e alta defesa
+Mago    80  30  5   Bola de Fogo    4   Dano mágico em área e ofensiva alta
+Ladino  90  25  8   Ataque Surpresa 3   70% de chance de causar dano triplo
+Clérigo 110 15  12  Cura Divina 4   Recupera 40 de vida e resiste bem
+⚔️ Mecânica de Combate
+ 
+O combate é baseado em turnos e ocorre entre o jogador e o inimigo.
+ 
+Opções de Ação
+ 
+1️⃣ Atacar — Causa dano físico direto
+2️⃣ Usar Poção — Recupera 50 pontos de vida
+3️⃣ Habilidade Especial — Executa o poder exclusivo da classe
+ 
+Cada turno reduz o tempo de recarga (cooldown) das habilidades.
+ 
+🧭 Cenários
+Nº  Cenário Descrição   Inimigos
+0   Vila Elder  Introdução e tutorial   Nenhum
+1   Floresta Sombria    Primeiros inimigos  Lobo das Sombras, Espírito Errante
+2   Catacumbas Perdidas Desafio intermediário   Esqueleto Guerreiro, Múmia Ancestral
+3   Castelo das Sombras Batalha final   Senhor das Sombras
+💻 Instalação
+🧩 Requisitos
+ 
+Python 3.10+
+ 
+Terminal compatível com UTF-8
+ 
+⚙️ Passos
+ 
+1️⃣ Clone o repositório ou baixe o arquivo:
+ 
+git clone https://github.com/seuusuario/castelo-das-sombras.git
+cd castelo-das-sombras
+ 
+ 
+2️⃣ Execute o jogo:
+ 
+python main.py
+ 
+ 
+ 
+🎯 Como Jogar
+ 
+Escolha seu personagem e nome
+ 
+Avance pelos cenários narrativos
+ 
+Use ataques, poções e habilidades com sabedoria
+ 
+Ganhe XP, ouro e relíquias
+ 
+Vença o Senhor das Sombras e liberte o reino
+ 
+💡 Dica: Habilidades têm tempo de recarga
+ 
+🤖 Modo IA (automático)
+ 
+Durante o início do jogo, você pode ativar o modo IA:
+ 
+Deseja que a IA jogue por você? (s/n): s
+ 
+ 
+A IA:
+ 
+Usa habilidades automaticamente se disponíveis
+ 
+Ataca quando não há cooldown
+ 
+Usa poções quando a vida cai abaixo de 50%
+ 
+Ideal para testes ou demonstrações automáticas.
+ 
+📁 Estrutura do Projeto
+jogo_rpg/
+├── main.py
+└── README.md
+ 
+ 
+💡 Código 100% independente — não requer módulos externos além da biblioteca padrão.
+ 
+🧱 Sistema de Progressão
+ 
+Suba de nível ao acumular 100 XP por nível atual
+ 
+Ganhe +20 Vida Máx, +5 Ataque, +3 Defesa por nível
+ 
+Derrote inimigos e chefes para obter ouro e relíquias
+ 
+🚀 Futuras Expansões
+ 
+🏹 Novas classes: Arqueiro, Necromante, Paladino
+ 
+🧭 Sistema de mapa com escolhas narrativas
+ 
+🧱 Inventário expandido (armaduras, armas)
+ 
+🧙‍♂️ Feitiços e efeitos de status
+ 
+💬 Sistema de diálogo e múltiplos finais
+ 
+🧑‍💻 Créditos
+ 
+Desenvolvido por: [Ana Laura, Flavia, João Vitor e Mirella]
+Versão: 1.0.0
+Linguagem: Python 3
+Estilo: RPG de Texto / Fantasia Sombria

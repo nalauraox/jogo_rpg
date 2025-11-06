@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "rpg_mvc_project"
+version = "0.1.0"
+description = "A text-based RPG game following the MVC architecture."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+# Add other dependencies here, for example:
+# requests = "^2.25.1"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
