@@ -61,7 +61,7 @@ Terminal compatível com UTF-8
  
 1️⃣ Clone o repositório ou baixe o arquivo:
  
-git clone https://github.com/seuusuario/castelo-das-sombras.git
+git clone https://github.com/nalauraox/jogo_rpg
 cd castelo-das-sombras
  
  
@@ -101,6 +101,11 @@ Ataca quando não há cooldown
 Usa poções quando a vida cai abaixo de 50%
  
 Ideal para testes ou demonstrações automáticas.
+Define uma classe chamada AIService.
+
+Implementa um método chamado decide_action, que recebe dois objetos (enemy e player).
+
+Baseado nos atributos vida e vida_max desses objetos, decide qual ação retornar ("retreat", "heal" ou "attack").
  
 📁 Estrutura do Projeto
 jogo_rpg/

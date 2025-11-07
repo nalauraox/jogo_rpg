@@ -9,3 +9,4 @@ class AIService:
             return "heal"
         else:
             return "attack"
+#Python puro (nenhuma biblioteca externa) é chamado de Python vanilla#
